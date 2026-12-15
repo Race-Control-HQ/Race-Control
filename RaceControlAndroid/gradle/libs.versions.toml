@@ -5,10 +5,10 @@
 # build; nothing here relies on APIs newer than the versions listed.
 [versions]
 agp = "9.5.3"
-kotlin = "2.4.21"
-ksp = "2.3.14"
-hilt = "2.60.1"
-composeBom = "2026.09.00"
+kotlin = "2.5.0"
+ksp = "2.3.15"
+hilt = "2.61"
+composeBom = "2026.12.00"
 activityCompose = "1.9.2"
 lifecycle = "2.8.6"
 navigation = "2.10.2"
